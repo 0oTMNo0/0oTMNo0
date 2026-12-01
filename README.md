@@ -22,10 +22,6 @@
   <a href="mailto:taban.nbz@gmail.com">
     <img src="./assets/pill-email.svg" alt="Email — taban.nbz@gmail.com" height="40" />
   </a>
-  &nbsp;
-  <a href="https://app.done.ir/en.html" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/pill-done.svg" alt="Done Messenger & Wallet" height="40" />
-  </a>
 </div>
 
 <br />
@@ -60,13 +56,11 @@
 
 <br />
 
-## Skills Matrix
+## Skills
 
-| Tier | Domains &amp; Technologies |
-| :--- | :--- |
-| **Master** | **Web &amp; UI:** `React` · `Next.js` · `TypeScript` · `JavaScript` · `HTML5` · `CSS3` · `Tailwind CSS` · `SSR / ISR` · `TanStack Query` · `Zustand` · `D3.js` · `Motion` · `next-intl` · `WCAG` · `Figma`<br />**Mobile:** `React Native CLI` · `Expo` · `Reanimated` · `Gesture Handler` · `Realm (AES-256)` · `FlashList` · `Deep Linking` · `Skia` · `Kotlin (Native Modules)` · `Firebase`<br />**Back-End, AI &amp; Quality:** `Node.js` · `Prisma ORM` · `PostgreSQL (Supabase)` · `REST APIs` · `WebSockets` · `Stripe` · `Zod` · `MCP Servers` · `ADK 2.0` · `Agent Orchestration` · `LLMs` · `Playwright` · `Jest` · `CI/CD` |
-| **Learning** | `Web3` · `Ozra` · `Kopress` *(Banking)* |
-| **Memory Bank** | **UI &amp; State:** `Preact` · `MUI` · `Mantine` · `Chakra UI` · `DaisyUI` · `SASS` · `Bootstrap` · `Dexie` · `Redux` · `RTK Query` · `Storybook` · `Webpack` · `Lighthouse` · `Sentry`<br />**Back-End, Data &amp; Other:** `Python` · `FastAPI` · `GraphQL` · `SQL` · `NoSQL` · `NumPy` · `Pandas` · `Scikit-learn` · `NLTK` · `MLP` · `KNN` · `C#` · `ASP.NET` · `Windows Forms` · `Java SE` · `Unreal Engine 4` |
+| Master                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | I'm learning                                                                                                                                                                                                                  | In the memory bank                                                                            |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------- |
+| <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,nodejs,postgres,prisma,kotlin,d3,vite,jest,figma,firebase,git,github&perline=6" alt="Mastered Skills" /><br /><br /><img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" /> <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" /> | <img src="https://skillicons.dev/icons?i=azure,cypress&perline=3" alt="Currently Learning" /><br /><br /><img src="https://img.shields.io/badge/Web3-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white" alt="Web3" /> | <img src="https://skillicons.dev/icons?i=solidity&perline=3" alt="Future Queue — Solidity" /> |
 
 <br />
 

@@ -237,7 +237,7 @@
         <g>
           <rect x="508" y="78" width="464" height="112" rx="20" fill="url(#stack-dark-glass-tile)" stroke="rgba(255,255,255,0.16)" stroke-width="1.15" />
           <circle cx="530" cy="102" r="4.5" fill="#67E8F9" />
-          <text x="543" y="106" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="rgba(255,255,255,0.54)">02 · MOBILE & 60 FPS</text>
+          <text x="543" y="106" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="rgba(255,255,255,0.54)">02 · MOBILE &amp; 60 FPS</text>
           <text x="954" y="106" text-anchor="end" font-size="12" font-weight="700" fill="#FFFFFF">Native &amp; Offline-First</text>
           
       <g>
@@ -284,7 +284,7 @@
         <g>
           <rect x="28" y="202" width="464" height="112" rx="20" fill="url(#stack-dark-glass-tile)" stroke="rgba(255,255,255,0.16)" stroke-width="1.15" />
           <circle cx="50" cy="226" r="4.5" fill="#C2F349" />
-          <text x="63" y="230" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="rgba(255,255,255,0.54)">03 · GENAI & AGENTS</text>
+          <text x="63" y="230" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="rgba(255,255,255,0.54)">03 · GENAI &amp; AGENTS</text>
           <text x="474" y="230" text-anchor="end" font-size="12" font-weight="700" fill="#FFFFFF">AI Flow &amp; Orchestration</text>
           
       <g>
@@ -331,7 +331,7 @@
         <g>
           <rect x="508" y="202" width="464" height="112" rx="20" fill="url(#stack-dark-glass-tile)" stroke="rgba(255,255,255,0.16)" stroke-width="1.15" />
           <circle cx="530" cy="226" r="4.5" fill="#F5C542" />
-          <text x="543" y="230" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="rgba(255,255,255,0.54)">04 · FULL-STACK & HCI</text>
+          <text x="543" y="230" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="rgba(255,255,255,0.54)">04 · FULL-STACK &amp; HCI</text>
           <text x="954" y="230" text-anchor="end" font-size="12" font-weight="700" fill="#FFFFFF">Data, APIs &amp; Usability</text>
           
       <g>
