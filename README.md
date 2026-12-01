@@ -38,16 +38,6 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-glass-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-glass-light.svg" />
-    <img alt="Technical Stack & AI Flow Ecosystem" src="./assets/stack-glass-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/frontend-architecture-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/frontend-architecture-light.svg" />
     <img alt="Frontend Architecture Decision Matrix — React, Next.js, React Native CLI &amp; Expo" src="./assets/frontend-architecture-dark.svg" width="100%" />
